@@ -78,10 +78,10 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'django_project',
-        'USER':'',
-        'PASSWORD':'',
+        'USER':'root',
+        'PASSWORD':'123456',
         'HOST':'localhost',
-        'PORT': ''
+        'PORT': '8888'
     }
 }
 
@@ -121,6 +121,7 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
 STATIC_URL = 'static/'
+LOGIN_URL='/login/'
 
 
 # Email

@@ -22,8 +22,6 @@ from core.views.general import about
 from core.views.user import user
 
 from core.views.product import product
-from core.views.product import create_product
-from core.views.product import save_product
 
 #auth_views
 from django.contrib.auth import views as auth_views
@@ -35,12 +33,9 @@ urlpatterns = [
     #user/id
     path('user/<int:user_id>',user),
 
-    # GET method
-    path('admin/product/create',create_product),
 
-    # POST method
-    path('admin/product/save',save_product),
+    path('login/',auth_views.LoginView.as_view(template_name="auth/login.html",next_page='/'),name='login_page'),
+    path('logout/',auth_views.LogoutView.as_view(next_page='/'), name='logout_action'),
 
-    path('login/',auth_views.LoginView.as_view(template_name="auth/login.html",next_page='/')),
-    path('logout/',auth_views.LogoutView.as_view(next_page='/'))
+    path('admin/',admin.site.urls)
 ]
