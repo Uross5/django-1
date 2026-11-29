@@ -1,7 +1,0 @@
- core/admin.py             |  3 [32m+++[m
- core/models.py            | 10 [32m++++++++++[m
- core/templates/index.html | 16 [32m+++++++++[m[31m-------[m
- core/views/product.py     | 20 [32m+[m[31m-------------------[m
- firstproject/settings.py  |  7 [32m++++[m[31m---[m
- firstproject/urls.py      | 11 [32m+++[m[31m--------[m
- 6 files changed, 30 insertions(+), 37 deletions(-)
